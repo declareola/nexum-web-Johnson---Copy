@@ -1,0 +1,6 @@
+{
+  "name": "Nexum",
+  "description": "Role-based web portal for Nexum. Single app rendering UI for worshippers, medical, security officers, drivers, and admin modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

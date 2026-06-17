@@ -1,0 +1,88 @@
+/* src/app/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ── Nexum Brand Palette ────────────────────────────────────────── */
+
+    /* Primary blue (nav background, buttons, module cards, text accents) */
+    --nx-blue:          #2952C4;   /* nav bg, "Create Account" btn, module card bg */
+    --nx-blue-dark:     #1B3A8A;   /* stats bar bg, CTA banner dark side */
+    --nx-blue-deep:     #163080;   /* CTA banner gradient deep */
+    --nx-blue-light:    #3B6FE8;   /* CTA banner lighter side */
+    --nx-blue-card:     #EEF3FF;   /* module card background */
+
+    /* Hero / page background */
+    --nx-hero-bg-from:  #D6E4F7;   /* hero top gradient */
+    --nx-hero-bg-to:    #F0F4FB;   /* hero bottom / page transition */
+
+    /* Problem section */
+    --nx-cream:         #FDF6EE;   /* warm cream section background */
+    --nx-icon-bg:       #F5E6C8;   /* beige icon box background */
+
+    /* Accent */
+    --nx-amber:         #F59E0B;   /* Login/Sign up btn, Browse Properties btn */
+    --nx-amber-dark:    #D97706;
+
+    /* Text */
+    --nx-text-black:    #0D0D0D;
+    --nx-text-dark:     #111827;
+    --nx-text-mid:      #374151;
+    --nx-text-muted:    #6B7280;
+    --nx-text-light:    #9CA3AF;
+
+    /* Borders */
+    --nx-border-light:  #E5E7EB;
+    --nx-border-blue:   rgba(59, 111, 232, 0.35);
+
+    /* ── shadcn-compatible semantic tokens ─────────────────────────── */
+    --background:           0 0% 100%;
+    --foreground:           222.2 84% 4.9%;
+    --card:                 0 0% 100%;
+    --card-foreground:      222.2 84% 4.9%;
+    --popover:              0 0% 100%;
+    --popover-foreground:   222.2 84% 4.9%;
+    --primary:              224 71% 47%;
+    --primary-foreground:   210 40% 98%;
+    --secondary:            210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted:                210 40% 96.1%;
+    --muted-foreground:     215.4 16.3% 46.9%;
+    --accent:               210 40% 96.1%;
+    --accent-foreground:    222.2 47.4% 11.2%;
+    --destructive:          0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border:               214.3 31.8% 91.4%;
+    --input:                214.3 31.8% 91.4%;
+    --ring:                 224 71% 47%;
+    --radius:               0.5rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; }
+}
+
+/* ── Leaflet ────────────────────────────────────────────────────────── */
+.leaflet-container          { z-index: 0; }
+.leaflet-pane               { z-index: 0 !important; }
+.leaflet-top,
+.leaflet-bottom             { z-index: 1 !important; }
+
+/* ── Hero grid overlay ──────────────────────────────────────────────── */
+.nx-hero-grid {
+  background-image:
+    linear-gradient(rgba(59,111,232,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59,111,232,0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* ── CTA banner dot pattern ─────────────────────────────────────────── */
+.nx-dot-pattern {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
